@@ -1,0 +1,21 @@
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets & environment
+.env
+.env.*
+credentials.json
+token.json
+
+# Logs, temp files, caches
+*.log
+*.tmp
+*.swp
+*.bak
+scratch/
+__pycache__/
+*.pyc
+.venv/
+venv/
